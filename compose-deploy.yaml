@@ -1,6 +1,6 @@
 services:
   catalog:
-    image: ghcr.io/Bill2264/cicd1-catalog-service
+    image: ghcr.io/bill2264/cicd1-catalog-service:lab8
     ports:
       - "8081:8081"
     environment:
@@ -9,7 +9,7 @@ services:
     volumes:
       - catalog_data:/app/data
   order:
-    image: ghcr.io/Bill2264/cicd1-Order-Service
+    image: ghcr.io/bill2264/cicd1-order-service:lab8
     ports:
       - "8082:8082"
     environment:
